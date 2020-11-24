@@ -13,7 +13,7 @@ To create a mc-build datapack, simply navigate to your chosen `world/datapacks` 
 
 Then inside the datapack folder, create a `src` folder, and a pack.mcmeta file. (The pack.mcmeta is identical to a vanilla pack.mcmeta)
 
-Then open a windows command prompt and navigate to your new datapack folder.
+Then open a command prompt and navigate to your new datapack folder.
 
 Once inside your datapack folder, run the command `mcb`.
 
