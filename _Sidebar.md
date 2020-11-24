@@ -1,0 +1,18 @@
+[Getting Started]()
+- [Installing mc-build]()
+- [Creating a config.json]()
+- [Setting up a development environment]()
+
+[Using mc-build]()
+- [mc-build command arguments]()
+- [The mc language]()
+  - [functions]()
+  - [function blocks]()
+  - [clocks]()
+  - [while & until]()
+  - [multiline commands]()
+  - [inline & multiline JS]()
+  - [!IF & LOOP]()
+  - [execute if else blocks]()
+  - []
+  - [macros]()
