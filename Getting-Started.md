@@ -8,3 +8,5 @@ To install mc-build on a windows 10 device you must first install Node.js. Simpl
 Once node is finished installing open the windows command line and run this command: `npm i -g mc-build`
 
 Tada! mc-build is now installed.
+
+# Creating a datapack
