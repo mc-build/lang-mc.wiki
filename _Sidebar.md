@@ -1,7 +1,7 @@
 [Getting Started](https://github.com/mc-build/lang-mc/wiki/Getting-Started)
 - [Installing mc-build](https://github.com/mc-build/lang-mc/wiki/Getting-Started#installing-mc-build)
-- [Setting up a development environment]()
-- [Creating a config file]()
+- [Setting up a development environment](https://github.com/mc-build/lang-mc/wiki/Getting-Started#creating-a-development-environment)
+- [Creating a config file](https://github.com/mc-build/lang-mc/wiki/Getting-Started#creating-a-config-file)
 
 [Using mc-build]()
 - [mc-build command arguments]()
