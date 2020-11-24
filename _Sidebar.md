@@ -7,6 +7,7 @@
 - [The mcb CLI](https://github.com/mc-build/lang-mc/wiki/The-mcb-CLI)
 - [The mc language](https://github.com/mc-build/lang-mc/wiki/The-mc-language)
   - [functions]()
+  - [directories]()
   - [function blocks]()
   - [clocks]()
   - [while & until]()
