@@ -5,7 +5,7 @@
 
 [Using mc-build]()
 - [The mcb CLI](https://github.com/mc-build/lang-mc/wiki/The-mcb-CLI)
-- [The mc language]()
+- [The mc language](https://github.com/mc-build/lang-mc/wiki/The-mc-language)
   - [functions]()
   - [function blocks]()
   - [clocks]()
