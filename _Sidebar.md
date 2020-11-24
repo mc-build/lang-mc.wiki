@@ -1,5 +1,5 @@
-[Getting Started]()
-- [Installing mc-build]()
+[Getting Started](https://github.com/mc-build/lang-mc/wiki/Getting-Started)
+- [Installing mc-build](https://github.com/mc-build/lang-mc/wiki/Getting-Started#installing-mc-build)
 - [Creating a config.json]()
 - [Setting up a development environment]()
 
