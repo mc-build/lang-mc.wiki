@@ -2,7 +2,7 @@
 
 [Video Tutorial on installing mc-build (Credit - AncientKingg)](https://streamable.com/bcljw4)
 
-To install mc-build on your device you must first install Node.js. On windows 10 you can simply visit their site ([nodejs.org](https://nodejs.org/en/)) and download and run the installer.
+To install mc-build on your device you must first install Node.js. Simply visit their site ([nodejs.org](https://nodejs.org/en/)) and download and run the installer.
 
 Once node is finished installing open a command prompt and run this command: `npm i -g mc-build`
 
