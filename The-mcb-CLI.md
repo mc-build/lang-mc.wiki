@@ -8,5 +8,8 @@ Builds the entire project once and exits.
 #### `mcb -config js|json`
 Creates a default config file of the given type
 
+#### `mcb -offline`
+Prevents the update check allowing you to run mcb while disconnected from the internet
+
 #### `mcb add lang <language>`
 Adds the given language to the project if it exists
