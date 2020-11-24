@@ -4,7 +4,7 @@
 - [Creating a config file](https://github.com/mc-build/lang-mc/wiki/Getting-Started#creating-a-config-file)
 
 [Using mc-build]()
-- [mc-build command arguments]()
+- [The mcb CLI](https://github.com/mc-build/lang-mc/wiki/The-mcb-CLI)
 - [The mc language]()
   - [functions]()
   - [function blocks]()
