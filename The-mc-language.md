@@ -184,7 +184,7 @@ say hello
 Inline JS blocks cannot span multiple lines.
 
 ### Multiline JS block
-Multiline JS blocks are JS code wrapped in `\n<%%\n` and `\n%%>\n`. (Note the newlines, the opening and closing brackets must be the only thing on that line. Only whitespace is allowed before them)
+Multiline JS blocks are JS code wrapped in `<%%` and `%%>`.
 ```
 <%%
     for (let i=0; i<10, i++) {
@@ -192,6 +192,7 @@ Multiline JS blocks are JS code wrapped in `\n<%%\n` and `\n%%>\n`. (Note the ne
     }
 %%>
 ```
+The opening and closing brackets must be the only thing on their line. Only whitespace is allowed before them
 
 Inline and Multiline JS blocks can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
