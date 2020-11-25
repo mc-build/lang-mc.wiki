@@ -97,18 +97,53 @@ This allows for manual naming to remove the `__generated__` folders from your da
 Function blocks can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/_edit#contexts)
 
 # Clocks
-Clocks are an easy way of running a function every set increment of time.
+Clocks are an easy way of running a function every x amount of time.
 For instance you could create a clock that runs every 5 seconds like this:
 ```
 clock 5s {
     say I run every 5 seconds!
 }
 ```
-the time argument takes a `schedule` command time input (`5s`, `10t`, `1d`)
+The time argument takes a `schedule` command time input (`5s`, `10t`, `1d`)
 
 Clocks can only be defined and used within [Folder context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/_edit#contexts)
 
-### [while & until]()
+# While, Async While, and Until
+#### while
+The while loop can be used to run a set of commands while a condition (defined as an `execute` subcommand chain) is true. It will halt the execution of the function until the loop exits:
+```
+scoreboard players set #i 0
+while(if score #i value matches ..10) {
+    tellraw @a [{"text":"loop "},{"score":{"name":"#i","objective":"value"}}]
+    scoreboard players add #i value 1
+}
+say I will run once the while loop has ended!
+```
+This will loop until the value of `#i` is greater than `10`, and then it will exit the loop and continue running the function
+
+### async while
+The async while loop will run a set of commands every x amount of time until it's condition is true without halting the execution of the function.
+```
+scoreboard players set #i value 0
+async while(if score #i value matches ..10,5t) {
+    scoreboard players add #i value 1
+    tellraw @a [{"text":"loop "},{"score":{"name":"#i","objective":"value"}}]
+}
+say I will run immediately after the first while loop
+```
+The async while loop can also have a `finally` function block defined that will execute it's contents once the loop exits:
+```
+scoreboard players set #i value 0
+async while(if score #i value matches ..10,5t) {
+    scoreboard players add #i value 1
+    tellraw @a [{"text":"loop "},{"score":{"name":"#i","objective":"value"}}]
+} finally {
+    say I will run once the loop exits!
+}
+say I will run immediately after the first while loop
+```
+
+while, async while, and until can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/_edit#contexts)
 
 ### [multiline commands]()
 
