@@ -120,7 +120,7 @@ say I will run once the while loop has ended!
 ```
 This will loop until the value of `#i` is greater than `10`, and then it will exit the loop and continue running the function
 
-## Async While
+### Async While
 The async while loop will run a set of commands every x amount of time until it's condition is true without halting the execution of the function.
 ```
 scoreboard players set #i value 0
@@ -151,7 +151,7 @@ until(if score #i value matches 10,1s) {
     scoreboard players add #i value 1
 }
 ```
-`async until` and the `finally` block are planned but not implemented as of yet.
+`blocking until` and the `finally` block are planned but not implemented as of yet.
 
 while, async while, and until can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
@@ -195,9 +195,50 @@ Multiline JS blocks are JS code wrapped in `\n<%%\n` and `\n%%>\n`. (Note the ne
 
 Inline and Multiline JS blocks can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
+# Compile time logic
+### !IF
+The compile time if statement can be used to omit code and/or functions if a certain condition is not met. For example if you didn't want a dev function to export unless a flag was true in the config you could do something like this:
+```
+!IF(config.dev) {
+    function dev_tool {
+        say I'm a dev function. Yay!
+    }
+}
+```
+This would only generate that function IF config.dev is set to `true`.
+### Shorthand !IF
+Same as !IF, but less to type:
+```
+!config.dev{
+    say hi
+}
+```
+### LOOP
+Compile time LOOP allows you to generate code based off of a JS iterable value. The second argument is the loop variable that will be passed to the context inside the loop.
+```
+# This will generate 10 functions, loop_0-9 that say their name when ran
+LOOP(10,i){
+    function loop_<%i%> {
+        say loop_<%i%>
+    }
+}
+```
 
-### [!IF & LOOP]()
+Compile time logic (!IF shorthand compile time if, and LOOP) can be defined and used within [Function and Folder context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
-### [execute if else blocks]()
+# Execute if else blocks
+Execute if else blocks allow you to write run-time if else logic with ease:
+```
+execute(if score #i value matches 1){
+    say The value is 1
+}else execute(if score #i value matches 2){
+    say The value is 2
+}else{
+    say I don't know what value it is, but it ain't 1 or 2 ',:I
+}
+```
 
-### [macros]()
+Execute if else blocks can be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
+
+
+# macros
