@@ -155,9 +155,46 @@ until(if score #i value matches 10,1s) {
 
 while, async while, and until can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
-### [multiline commands]()
+# Multiline Commands
+*WARNING* This feature is *experimental*. It may not always work the way you expect
 
-### [inline & multiline JS]()
+You can use `()` curved brackets to surround a command to allow newlines in that command:
+```
+(
+    execute
+    if block ~ ~ ~ stone
+    if block ~ ~1 ~ stone
+    run say hi
+)
+# This would compile to:
+execute if block ~ ~ ~ stone if block ~ ~1 ~ stone run say hi
+```
+
+Multiline commands can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
+
+# Inline & Multiline JS Blocks
+### Inline JS block
+Inline JS blocks are JS code wrapped in `<%` and `%>`. Whatever the JS inside of those brackets returns will be what is inserted into the command/line:
+```
+# For instance if the value of config.text is "hello" than this code:
+say <%config.text%>
+# Will compile to this:
+say hello
+```
+Inline JS blocks cannot span multiple lines.
+
+### Multiline JS block
+Multiline JS blocks are JS code wrapped in `\n<%%\n` and `\n%%>\n`. (Note the newlines, the opening and closing brackets must be the only thing on that line. Only whitespace is allowed before them)
+```
+<%%
+    for (let i=0; i<10, i++) {
+        emit(`say ${i}`)
+    }
+%%>
+```
+
+Inline and Multiline JS blocks can only be defined and used within [Function context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
+
 
 ### [!IF & LOOP]()
 
