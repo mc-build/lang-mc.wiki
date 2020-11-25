@@ -108,7 +108,7 @@ The time argument takes a `schedule` command time input (`5s`, `10t`, `1d`)
 Clocks can only be defined and used within [Folder context](https://github.com/mc-build/lang-mc/wiki/The-mc-language/#contexts)
 
 # While, Async While, and Until
-### while
+### While
 The `while` loop can be used to run a set of commands while a condition (defined as an `execute` subcommand chain) is true. It will halt the execution of the function until the loop exits:
 ```
 scoreboard players set #i 0
@@ -120,7 +120,7 @@ say I will run once the while loop has ended!
 ```
 This will loop until the value of `#i` is greater than `10`, and then it will exit the loop and continue running the function
 
-## async while
+## Async While
 The async while loop will run a set of commands every x amount of time until it's condition is true without halting the execution of the function.
 ```
 scoreboard players set #i value 0
@@ -142,7 +142,7 @@ async while(if score #i value matches ..10,5t) {
 say I will run immediately after the first while loop
 ```
 
-### until
+### Until
 The `until` loop will run a set of commands every x amount of time until the condition is met. It will not halt function execution:
 ```
 scoreboard players set #i value 0
